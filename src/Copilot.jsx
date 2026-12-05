@@ -9,7 +9,7 @@ import {
   useMap,
 } from "react-leaflet";
 
-const API = import.meta.env.VITE_COPILOT_API || "http://localhost:8001";
+const API = import.meta.env.VITE_COPILOT_API || "https://ambiguity-aware-copilot-backend.onrender.com";
 
 async function call(path, body) {
   const response = await fetch(`${API}${path}`, {
